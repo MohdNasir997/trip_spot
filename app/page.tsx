@@ -1,7 +1,7 @@
+import CtaComponent from "@/components/custom/Cta/Cta";
 import FooterComponent from "@/components/custom/Footer/Footer";
 import HeroComponent from "@/components/custom/Hero/Hero";
 import NavbarComponent from "@/components/custom/Navbar/Navbar";
-import Image from "next/image";
 
 export default function Home() {
   return (
@@ -12,6 +12,7 @@ export default function Home() {
       <div className="z-10 relative">
       <HeroComponent />
       </div>
+      <CtaComponent/>
       <FooterComponent />
     </div>
   );
