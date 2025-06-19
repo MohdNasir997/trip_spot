@@ -7,13 +7,13 @@ export default function FooterComponent() {
       <div className="container max-w-7xl grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-sm">
         <div className="grid gap-1">
           <h3 className="font-semibold">Company</h3>
-          <Link href="/about" prefetch={false}>
+          <Link href="#about" prefetch={false}>
             About Us
           </Link>
-          <Link href="#" prefetch={false}>
+          <Link href="#team" prefetch={false}>
             Our Team
           </Link>
-          <Link href="/contact" prefetch={false}>
+          <Link href="#contact" prefetch={false}>
             Contact
           </Link>
           <Link href="/blogs" prefetch={false}>
@@ -21,18 +21,18 @@ export default function FooterComponent() {
           </Link>
         </div>
         <div className="grid gap-1">
-          <h3 className="font-semibold">Products</h3>
-          <Link href="#" prefetch={false}>
-            Men
+          <h3 className="font-semibold">Tours</h3>
+          <Link href="#tours" prefetch={false}>
+            American Tours
           </Link>
-          <Link href="#" prefetch={false}>
-            Women
+          <Link href="#tours" prefetch={false}>
+            Canadian Tours
           </Link>
-          <Link href="#" prefetch={false}>
-            Kids
+          <Link href="#tours" prefetch={false}>
+            European Tours
           </Link>
-          <Link href="#" prefetch={false}>
-            Accessories
+          <Link href="#tours" prefetch={false}>
+            Asian Tours
           </Link>
         </div>
         <div className="grid gap-1">
@@ -40,13 +40,13 @@ export default function FooterComponent() {
           <Link href="/blogs" prefetch={false}>
             Blog
           </Link>
-          <Link href="/community" prefetch={false}>
+          <Link href="#contact" prefetch={false}>
             Community
           </Link>
-          <Link href="/contact" prefetch={false}>
+          <Link href="#contact" prefetch={false}>
             Support
           </Link>
-          <Link href="/faq" prefetch={false}>
+          <Link href="#faq" prefetch={false}>
             FAQs
           </Link>
         </div>
@@ -64,7 +64,7 @@ export default function FooterComponent() {
         </div>
         <div className="grid gap-1">
           <h3 className="font-semibold">Contact</h3>
-          <Link href="/contact" prefetch={false}>
+          <Link href="#contact" prefetch={false}>
             Support
           </Link>
           <Link href="#" prefetch={false}>
